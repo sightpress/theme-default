@@ -20,7 +20,7 @@
         {%- endif %}
         {% block content %}{% endblock %}
         {%- if updated_at is defined and updated_at %}
-        <p class="page-updated">{{ t('Last updated') }} <time datetime="{{ updated_at|date('Y-m-d\\TH:i:s\\Z', 'UTC') }}">{{ updated_at|user_date }}</time></p>
+        <p class="page-updated">{{ t('Last updated') }} <time datetime="{{ updated_at|date('Y-m-d\\TH:i:s\\Z', 'UTC') }}">{{ updated_at|format_date }}</time></p>
         {%- endif %}
     </div>
     {%- if side %}
