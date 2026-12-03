@@ -1,5 +1,13 @@
 # Changelog
 
+## [0.4.0](https://github.com/sightpress/theme-default/compare/0.3.1...0.4.0) (2026-12-03)
+
+
+### Features
+
+* accept theme-interface 0.4, and leave the title to a hero block (TI-0.4) ([#11](https://github.com/sightpress/theme-default/issues/11)) ([93a730d](https://github.com/sightpress/theme-default/commit/93a730da5154034b3e9da8e3245eac86c1d74759))
+* show the page's date with format_date, and no language switcher on a site with one language (I-9, I-10) ([#13](https://github.com/sightpress/theme-default/issues/13)) ([9962a61](https://github.com/sightpress/theme-default/commit/9962a61c203ba4ff5f15165375e6c03d9206b192))
+
 ## [0.3.1](https://github.com/sightpress/theme-default/compare/0.3.0...0.3.1) (2026-11-26)
 
 
