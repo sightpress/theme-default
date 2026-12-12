@@ -36,6 +36,8 @@ with dark text, bold headings and blue underlined links.
 
 - PHP 8.5 or later
 - `sightpress/theme-interface` 0.2
+- SightPress core 0.7 or later: the templates write pictures with core's `image_attributes()` Twig function, which
+  gives each one its size (so nothing moves while it loads) and says when it loads
 
 ## Development
 
