@@ -1,5 +1,17 @@
 # Changelog
 
+## [0.5.0](https://github.com/sightpress/theme-default/compare/0.4.0...0.5.0) (2026-12-12)
+
+
+### Features
+
+* write the logo with core's image_attributes() (H-2.6) ([#16](https://github.com/sightpress/theme-default/issues/16)) ([fa4cc8b](https://github.com/sightpress/theme-default/commit/fa4cc8ba42b4b939b999530e88999e1555986858))
+
+
+### Bug fixes
+
+* keep the header still while the menu script loads (H-2.6) ([#15](https://github.com/sightpress/theme-default/issues/15)) ([c77fe12](https://github.com/sightpress/theme-default/commit/c77fe12beaaea1c1ae9e5797eddaf00f6ee94849))
+
 ## [0.4.0](https://github.com/sightpress/theme-default/compare/0.3.1...0.4.0) (2026-12-03)
 
 

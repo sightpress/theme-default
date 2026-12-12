@@ -16,7 +16,7 @@ concurrency:
   cancel-in-progress: ${{ github.event_name == 'pull_request' }}
 
 env:
-  COMPOSER_ROOT_VERSION: 0.4.x-dev
+  COMPOSER_ROOT_VERSION: 0.5.x-dev
 
 jobs:
   check:
