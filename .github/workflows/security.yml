@@ -19,7 +19,7 @@ permissions:
 
 # Core is a dev dependency and requires this theme: Composer is told which version this checkout is (as in ci.yml).
 env:
-  COMPOSER_ROOT_VERSION: 0.4.x-dev
+  COMPOSER_ROOT_VERSION: 0.5.x-dev
 
 concurrency:
   group: ${{ github.workflow }}-${{ github.ref }}
